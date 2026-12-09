@@ -113,7 +113,7 @@ word_of_wisdom: "Every error that makes you crazy develops you into a better pro
 
 <div align="center">
 
-[![Email](https://img.shields.io/badge/Email-hatorimikael%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hatorimikael@gmail.com)
+[![Email](https://img.shields.io/badge/Email-mfawwazalmumtaz%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:,fawwazalmumtaz@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-fawwazgoreng-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/fawwazgoreng)
 
 </div>
