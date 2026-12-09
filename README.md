@@ -59,13 +59,13 @@ word_of_wisdom: "Every error that makes you crazy develops you into a better pro
 
 ### 🧰 Tool
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
 ### ☁️ Automation *(Currently Learning)*
 ![n8n](https://img.shields.io/badge/n8n-Workflows-orange?style=for-the-badge&logo=n8n)
 
 ### ☁️ Cloud & DevOps *(Currently Learning)*
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
 
 ### 🤖 AI Engineering *(Future Learning)*
